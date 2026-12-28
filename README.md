@@ -82,14 +82,12 @@ You need a recent stable [Rust](https://rustup.rs) and, on Linux, the ALSA
 development files (`libasound2-dev` on Debian and Ubuntu, `alsa-lib-devel` on
 Fedora, `alsa-lib` on Arch).
 
-From a copy of this repository:
-
 ```sh
-cargo install --path .
+cargo install --locked --git https://github.com/aymq3/tui-pinball
 tui-pinball
 ```
 
-Or run it without installing: `cargo run --release`
+Or, from a copy of this repository, run it without installing: `cargo run --release`
 
 ## Controls
 
@@ -155,3 +153,7 @@ main shots can be reached.
 | `src/kit.rs` | trails, words, targets and obstacles |
 | `src/ascii.rs` | drawing |
 | `src/audio.rs` | the synthesiser |
+
+## License
+
+[MIT](LICENSE)
