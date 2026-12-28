@@ -3,62 +3,14 @@
 Pinball in your terminal, drawn entirely in quiet grey ASCII. No images and no
 background colours: from across the room it could be any other terminal window.
 
-```
-                       __---"""""""""""---__
-                  _--""                     ""--_
-               _-"         ,    ,   ,            "-_
-            _-"       ,        o         ,          "-_
-          -"      ,                           ,        "-
-        /                                 o       ,       \
-       /       ,                                           \
-      /         o       v.v                                |\
-    /                                             o        |  \
-    /                                        o             |  \
-   /                                                       |   \
-  |-_        v                   \     \                   |    |
-  |  "-            /              \     \                  |    |
-  |    "-_       _/                \     \       /_\       |    |
-  |       ""----"                   /    /                 |    |
-  |                          o     /    /                  |    |
-  ||                              /    /        _-         |    |
-  |                              /     /       "           |    |
-  ||                o   nnn     \     \             o      |    |
-  ||                 ()          \     \                   |    |
-  ||                              \    \                   |    |
-  |     .---.              o      \     \                 ||    |
-  |    ~'-~-'~ ~  ~  ~  ~        ~  ~  ~  ~  ~  ~  ~       |    |
-  | ~             .----.   ~  ~                       ~  ~||    |
-  |               (    )                            o      |    |
-  |               '----'              *                   ||    |
-  |      .----.                             o              |    |
-  |      (    )                                           ||    |
-  |      '----'                     ><>                    |    |
-  |                      ,  ,           ,      ,          ||    |
-  | []          ,     ,   .    ,     ,        o     o      |    |
-  |                  .                                     |    |
-  |\           o    .     .   ***            o           _ |    |
-  | \                                                 _-"  |    |
-  | /               .    .     o                           |    |
-  /           --_    t     i      d      e                 |    |
-  |                                                        |    |
-  |         \ ,              ,        ,  ,  ,              |    |
-  |    |    |\   ,  ,           ,  ,           ,       |   |    |
-  |    |    | \                             .----.     |   |    |
-  |    |    |  \                            (    )     |   |    |
-  |    _    --_ \                           '----'    _|   |    |
-  |     "--_   --\                                 _-"     |    |
-  |         "-_   "                            _--"        |    |
-  |            "-_                          _-"            |    |
-  |               "-                      -"               |    |
-  |                  "-_              _-"                  |    |
-  |                     "--_      _--"                     |    |
-  |                                                        |    |
-  |                                                        |    |
-  |                                                        |  = |
-  |                                                        |    |
-```
-
-*low water, one of the six tables*
+<p align="center">
+  <img src="docs/coin-op.png" width="640" alt="The coin-op table drawn in grey ASCII, with its rules and score in a side panel">
+</p>
+<p align="center">
+  <img src="docs/escapement.png" width="49%" alt="The escapement table: a clock face around a turning ring">
+  <img src="docs/low-water.png" width="49%" alt="The low water table: a rock pool with a tide line across it">
+</p>
+<p align="center"><em>coin-op, escapement and low water</em></p>
 
 - **Six tables**, each with its own layout, physics, moving parts and sounds
 - **24 timed modes**, four per table, with a finale for beating all four
