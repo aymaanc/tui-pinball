@@ -35,7 +35,7 @@ development files (`libasound2-dev` on Debian and Ubuntu, `alsa-lib-devel` on
 Fedora, `alsa-lib` on Arch).
 
 ```sh
-cargo install --locked --git https://github.com/aymq3/tui-pinball
+cargo install --locked --git https://github.com/aymaanc/tui-pinball
 tui-pinball
 ```
 
